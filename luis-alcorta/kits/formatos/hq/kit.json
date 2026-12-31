@@ -1,0 +1,8 @@
+{
+  "format": "hq",
+  "engine": "canvas2d",
+  "files": ["hq_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.HQ: comic pages, sliding panels, halftone dots, cartoon cast, speech/thought balloons, sound-effect bursts, narration-box captions, page turn. API in the header of scenes/hq_kit.js."
+}

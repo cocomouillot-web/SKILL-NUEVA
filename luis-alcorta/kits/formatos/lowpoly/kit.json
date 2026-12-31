@@ -1,0 +1,9 @@
+{
+  "format": "lowpoly",
+  "engine": "stage3d",
+  "files": [],
+  "dirs": { "kit": "scenes/kit" },
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/city_example.js", "scenes/explain.js"],
+  "notes": "scenes/kit/lowpoly.js: faceted pastel vignettes (floating islands, trees, mountains, clouds, waving sea, planets, people, birds, boats), soft light, drifting confetti, orbit camera, own captions and HUD. API in its header."
+}

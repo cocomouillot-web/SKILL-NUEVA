@@ -1,0 +1,13 @@
+{
+  "format": "tablero",
+  "engine": "canvas2d",
+  "files": [
+    "tablero.js"
+  ],
+  "dirs": {},
+  "template": "prueba",
+  "remove": [
+    "scenes/hook.js",
+    "scenes/middle.js"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "format": "ukiyo-e",
+  "engine": "canvas2d",
+  "files": ["woodblock_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.UK: Japanese woodblock print look. Key-block outlines, flat off-register colour with wood grain, bokashi, curling waves, seigaiha sea, snow-capped cones, kasumi cloud bands, pines, boats, cranes, travellers, cartouche captions, cloud-band transition. API in the header of scenes/woodblock_kit.js."
+}

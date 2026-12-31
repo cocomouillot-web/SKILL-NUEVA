@@ -1,0 +1,9 @@
+{
+  "format": "miniatura-tiltshift",
+  "engine": "stage3d",
+  "files": [],
+  "dirs": { "kit": "scenes/kit" },
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/city_example.js", "scenes/explain.js"],
+  "notes": "scenes/kit/mini.js: a procedural city seen from above through a tilt-shift lens (blur bands, saturated grade), timelapse traffic and people, sun and shadows by hour, night windows and light trails, crowds, a jam, a growing tower, own captions, clock and HUD. API in its header."
+}

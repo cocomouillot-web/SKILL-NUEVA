@@ -1,0 +1,9 @@
+{
+  "format": "simulacion-3d",
+  "engine": "stage3d",
+  "files": [],
+  "dirs": { "kit": "scenes/kit" },
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/city_example.js", "scenes/explain.js"],
+  "notes": "scenes/kit/sim.js: a shared low-poly world in metres (sunset highway with queued traffic and brake waves, roundabout, stadium with crowds, farmland), sky presets, flying-camera helpers, own captions and HUD. API in its header."
+}

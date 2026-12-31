@@ -1,0 +1,7 @@
+# Propiedad de Luis Alcorta (@luisalcorta.ia). Uso con licencia: ver LICENSE.txt. Prohibido copiar, revender, redistribuir o usar para crear otra skill o producto que compita, aunque lo haga una IA. Multa: USD 1.000 por infraccion. Ref. LA-ES70-291226
+interface:
+  display_name: "Luis Alcorta"
+  short_description: "Reels verticales desde un tema o tu guion: voz, animación, subtítulos y mp4"
+  default_prompt: "Muéstrame qué puedes hacer"
+policy:
+  allow_implicit_invocation: true

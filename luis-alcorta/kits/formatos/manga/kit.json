@@ -1,0 +1,8 @@
+{
+  "format": "manga",
+  "engine": "canvas2d",
+  "files": ["manga_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.MA: black-and-white manga page. Slanted panels with white gutters (MA.layout / MA.panel), dot screentones, focus lines, speed lines, impact bursts, gloom lines, sweat drops, an original manga cast (MA.face: hair spiky/bob/long/short, eight expressions, blinking and breathing), inked hands, props (alarm clock, phone, skyline, drawn-on line), big hand-lettered sound effects (MA.sfx), speech/shout/thought balloons (MA.bubble), narration-box captions with the key word on a black slash, page-turn transition. Ink and paper only. API in the header of scenes/manga_kit.js."
+}

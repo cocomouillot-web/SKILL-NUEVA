@@ -1,0 +1,8 @@
+{
+  "format": "noir",
+  "engine": "canvas2d",
+  "files": ["noir_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.NOIR: film noir in hard black and white: blinds light, rain, wet street, fog and steam, a side-lit detective, desk props, fingerprints, title cards, film grain and flicker, iris and blinds wipes. API in the header of scenes/noir_kit.js."
+}

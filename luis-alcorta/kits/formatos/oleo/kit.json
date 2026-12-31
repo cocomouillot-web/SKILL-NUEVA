@@ -1,0 +1,8 @@
+{
+  "format": "oleo",
+  "engine": "canvas2d",
+  "files": ["oil_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.OL: oil painting painted live. Any vector drawing becomes impasto brush strokes that follow the forms (OL.picture / OL.paint, underpainting then detail), painted backdrops, painted words and numbers, a travelling brush, ready motifs (sun, moon, cloud, hills, sea, tree, cypress, house, boat, person, vase, fruit, cup, heart, field, bottle), toned linen canvas, gilded frame, dark-paint band captions, brush-swipe transition. API in the header of scenes/oil_kit.js."
+}

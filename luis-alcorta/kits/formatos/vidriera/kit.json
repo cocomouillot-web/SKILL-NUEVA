@@ -1,0 +1,8 @@
+{
+  "format": "vidriera",
+  "engine": "canvas2d",
+  "files": ["glass_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.VI: medieval stained-glass look. Jewel-coloured glass panes with lead came and grisaille painting, an arched window in a stone wall with a border of small squares, panes that light up when a sweep of sunlight crosses them, light beams and dust, rose windows, medallions, robed figures, trees, towers, water, boats, birds, flames, books, glass scroll labels, lead-lattice transition, banner captions. API in the header of scenes/glass_kit.js."
+}

@@ -1,0 +1,8 @@
+{
+  "format": "giz",
+  "engine": "canvas2d",
+  "files": ["giz_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.GZ: chalk strokes that draw themselves, board background, stick figures, doodles, handwriting, chalk captions, eraser transition. API in the header of scenes/giz_kit.js."
+}

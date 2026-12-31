@@ -1,0 +1,8 @@
+{
+  "format": "arcade-tarjetas",
+  "engine": "canvas2d",
+  "files": ["cards_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.AC: collectible cards. A foil pack that shakes and tears open, cards that fly out face down and flip in 3D, rarity frames from common to legendary, holographic shine, light rays, bursts, sparkles, bouncing banners and a collection row; heavy condensed captions with the key word in gold. API in the header of scenes/cards_kit.js."
+}

@@ -1,0 +1,9 @@
+{
+  "format": "voxel",
+  "engine": "stage3d",
+  "files": [],
+  "dirs": { "kit": "scenes/kit" },
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/city_example.js", "scenes/explain.js"],
+  "notes": "scenes/kit/voxel.js: a voxel world (floating land chunks, cube trees, houses, towers, water, clouds, cube letters and numbers), the BLOCO mascot, assemble/crumble animation, own captions and HUD. API in its header."
+}

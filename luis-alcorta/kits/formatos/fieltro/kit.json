@@ -1,0 +1,8 @@
+{
+  "format": "fieltro",
+  "engine": "canvas2d",
+  "files": ["felt_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.FT: felt board, cut-felt pieces with fuzzy edges, thickness and visible stitches, buttons, plush critters and a felt doll that bounce, scenery and props, felt letters, felt-disc transition, felt-letter captions. API in the header of scenes/felt_kit.js."
+}

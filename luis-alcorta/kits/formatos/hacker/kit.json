@@ -1,0 +1,8 @@
+{
+  "format": "hacker",
+  "engine": "canvas2d",
+  "files": ["hacker_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.HK: typed terminal text, windows, progress bars, alert boxes, node diagrams with packets, ASCII art from any shape, code rain, a WebGL CRT pass with glitches, command-line captions. API in the header of scenes/hacker_kit.js."
+}

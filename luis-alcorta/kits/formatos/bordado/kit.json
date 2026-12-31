@@ -1,0 +1,8 @@
+{
+  "format": "bordado",
+  "engine": "canvas2d",
+  "files": ["embroidery_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.BD: wooden table, embroidery hoop with linen, thread stitches that sew themselves (satin, running, back, chain, stem, french knots, daisy petals, cross-stitch pixels), embroidered lettering, motifs and an embroidered person, fabric-panel transition, embroidered-label captions. API in the header of scenes/embroidery_kit.js."
+}

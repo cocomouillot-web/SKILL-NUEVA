@@ -1,0 +1,14 @@
+{
+  "format": "numeros",
+  "engine": "canvas2d",
+  "files": [
+    "nq_extra.js",
+    "nq_kit.js"
+  ],
+  "dirs": {},
+  "template": "prueba",
+  "remove": [
+    "scenes/hook.js",
+    "scenes/middle.js"
+  ]
+}

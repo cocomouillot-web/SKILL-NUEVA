@@ -1,0 +1,8 @@
+{
+  "format": "isometrico",
+  "engine": "canvas2d",
+  "files": ["iso_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.IS: floating isometric diorama on a pastel gradient (true orthographic projection with yaw, painter's sort), slab, shaded blocks with window grids and gable roofs, cylinders, cones, trees, tiny walking people, vehicles, floor paths and flows, parcel stacks, coin columns, pin labels, bubbles, ping rings, turntable transition, captions with an extruded coral key word. API in the header of scenes/iso_kit.js."
+}

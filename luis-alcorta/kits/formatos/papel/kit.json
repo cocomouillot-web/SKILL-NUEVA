@@ -1,0 +1,8 @@
+{
+  "format": "papel",
+  "engine": "canvas2d",
+  "files": ["paper_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.PK: torn paper primitives, backgrounds, characters, paper-strip captions. API in the header of scenes/paper_kit.js."
+}

@@ -1,0 +1,14 @@
+{
+  "format": "plastilina",
+  "engine": "stage3d",
+  "files": [],
+  "dirs": {
+    "kit": "scenes/kit"
+  },
+  "template": "prueba",
+  "remove": [
+    "scenes/hook.js",
+    "scenes/city_example.js",
+    "scenes/explain.js"
+  ]
+}

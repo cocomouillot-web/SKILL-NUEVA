@@ -1,0 +1,8 @@
+{
+  "format": "texto-cinetico",
+  "engine": "canvas2d",
+  "files": ["kinetic_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.KT: kinetic typography, words only. KT.scene(i0, i1, {mode, pal, key}) builds a whole scene from a word range: 'stack' (justified poster, lines slide in and collide), 'slam' (one huge word at a time, page flips colour on the key word), 'pile' (words fall and pile up), 'tunnel' (words recede into depth). KT.auto() makes one scene per sentence. Three colours (ink black, bone, acid yellow; KT.colors swaps them), Anton + Playfair italic, diagonal slab transition, no separate captions. API in the header of scenes/kinetic_kit.js."
+}

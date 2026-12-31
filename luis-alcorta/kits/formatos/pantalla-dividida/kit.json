@@ -1,0 +1,13 @@
+{
+  "format": "pantalla-dividida",
+  "engine": "canvas2d",
+  "files": [],
+  "dirs": {
+    "kit": "scenes/kit"
+  },
+  "template": "prueba",
+  "remove": [
+    "scenes/hook.js",
+    "scenes/middle.js"
+  ]
+}

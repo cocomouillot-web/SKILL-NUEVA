@@ -1,0 +1,8 @@
+{
+  "format": "synthwave",
+  "engine": "canvas2d",
+  "files": ["synth_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.SY: 80s neon horizon. Moving neon grid, striped retro sun, wireframe mountains, palms, chrome lettering, glowing wireframe solids, a sports car seen from behind, panels, bars, CRT screen, chrome captions. API in the header of scenes/synth_kit.js."
+}

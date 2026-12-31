@@ -1,0 +1,8 @@
+{
+  "format": "graficos-revista",
+  "engine": "canvas2d",
+  "files": ["revista_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.GR: business-magazine data page (masthead, kicker, serif headline, dek, source), charts that draw on the words (hairline axes, inking lines with area, stacked bars, pie with leader labels, shaded bands, markers, italic callouts), page-turn transition, editorial captions. API in the header of scenes/revista_kit.js."
+}

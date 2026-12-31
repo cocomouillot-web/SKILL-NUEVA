@@ -1,0 +1,8 @@
+{
+  "format": "noche-violeta",
+  "engine": "canvas2d",
+  "files": ["night_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.NV: violet night sky with twinkling stars and dust, soft halo circles, flat floating props (cards, constellation brain, flip calendar, settings phone, chat window, bubble crowd), an original cute character at a desk, glowing pill labels, word-by-word captions with a selection box. API in the header of scenes/night_kit.js."
+}

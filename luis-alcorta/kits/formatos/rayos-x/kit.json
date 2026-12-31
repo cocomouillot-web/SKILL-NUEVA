@@ -1,0 +1,8 @@
+{
+  "format": "rayos-x",
+  "engine": "canvas2d",
+  "files": ["xray_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.XR: X-ray light box, dual render (solid look outside the scanner lens, glowing radiograph inside), X-ray primitives (parts, cells, boards, coils, flows), labels, field waves, exposure-flash transition, captions with a cyan scan bracket. API in the header of scenes/xray_kit.js."
+}

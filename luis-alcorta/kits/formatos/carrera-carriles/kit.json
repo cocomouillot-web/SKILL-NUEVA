@@ -1,0 +1,8 @@
+{
+  "format": "carrera-carriles",
+  "engine": "canvas2d",
+  "files": ["race_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.CR: two or three stacked lane panels, one stick runner per lane (run, sprint, tired, walk, kneel, fall, crawl, sit, cheer), scrolling landscapes per lane, finish gantry with tape, distance counter, verdict tags, closing plate and its own captions. API in the header of scenes/race_kit.js."
+}

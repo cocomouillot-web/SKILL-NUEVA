@@ -1,0 +1,8 @@
+{
+  "format": "aquarela",
+  "engine": "canvas2d",
+  "files": ["watercolor_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.AQ: watercolour paper, blooming washes, living ink lines, gentle characters, landscapes, paint-splash transition, brush-lettered captions. API in the header of scenes/watercolor_kit.js."
+}

@@ -1,0 +1,8 @@
+{
+  "format": "telejornal",
+  "engine": "canvas2d",
+  "files": ["tj_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.TJ: TV news studio, illustrated anchor, graphics windows, maps, charts, lower thirds, ticker, LIVE/BREAKING badges, closed-caption box, sting transitions. API in the header of scenes/tj_kit.js."
+}

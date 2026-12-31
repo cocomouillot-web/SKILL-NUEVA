@@ -1,0 +1,8 @@
+{
+  "format": "sticker",
+  "engine": "canvas2d",
+  "files": ["st_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.ST: die-cut stickers (white border, soft shadow) that slap, peel on, drop, bounce and peel off a saturated background; 38 ready artworks, word and label stickers, word-sticker captions, a full-frame peel-away transition. API in the header of scenes/st_kit.js."
+}

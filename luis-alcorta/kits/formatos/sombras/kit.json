@@ -1,0 +1,14 @@
+{
+  "format": "sombras",
+  "engine": "canvas2d",
+  "files": [
+    "piezas.js",
+    "sombras.js"
+  ],
+  "dirs": {},
+  "template": "prueba",
+  "remove": [
+    "scenes/hook.js",
+    "scenes/middle.js"
+  ]
+}

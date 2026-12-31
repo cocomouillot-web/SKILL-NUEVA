@@ -1,0 +1,8 @@
+{
+  "format": "acertijo-pueblo",
+  "engine": "canvas2d",
+  "files": ["pueblo_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.AP: sunny village square with a stone fountain, original characters, clay jugs, a riddle engine (fill / pour / empty with levels), game HUD (numbered rules, Steps counter, gauges, think countdown, cards, stamps) and captions on a navy plate. API in the header of scenes/pueblo_kit.js."
+}

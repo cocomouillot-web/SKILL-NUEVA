@@ -1,0 +1,35 @@
+{
+  "_ayuda": "Natural sounds the buyer generates with their own account. No audio file ships with the skill. `takes`: prompt and seconds per file. `uses`: the mixer's sound type -> takes (rotated so hits never repeat) and level in dB under the voice.",
+  "takes": {
+    "knock1": {"seconds": 1, "prompt": "single soft knock on a wooden table, close, dry, natural recording, no music"},
+    "knock2": {"seconds": 1, "prompt": "single light tap of a knuckle on wood, close, dry, natural recording, no music"},
+    "knock3": {"seconds": 1, "prompt": "single muted knock on a small wooden box, dry, natural recording, no music"},
+    "tick1": {"seconds": 1, "prompt": "single quiet click of a pen, close, dry, natural recording, no music"},
+    "swish1": {"seconds": 1, "prompt": "quick soft swish of a cloth moving through the air, natural recording, no music"},
+    "swish2": {"seconds": 1, "prompt": "short airy swish of a thin stick through the air, natural recording, no music"},
+    "swish3": {"seconds": 1, "prompt": "fast light swish of a sheet of paper through the air, natural recording, no music"},
+    "whoosh1": {"seconds": 1, "prompt": "short natural whoosh of air passing close by, soft, no synth, no music"},
+    "thud1": {"seconds": 1, "prompt": "soft low thud of a heavy book landing on a table, natural recording, no music"},
+    "thud2": {"seconds": 1, "prompt": "muffled thud of a small sack dropped on a wooden floor, natural recording, no music"},
+    "impact1": {"seconds": 1, "prompt": "deep soft impact of a heavy object on a thick wooden floor, natural recording, no boom, no music"},
+    "stamp1": {"seconds": 1, "prompt": "single rubber stamp pressed firmly on paper on a desk, natural recording, no music"},
+    "rustle1": {"seconds": 1, "prompt": "brief gentle rustle of paper, close, natural recording, no music"},
+    "breeze1": {"seconds": 2, "prompt": "soft breeze slowly rising, natural outdoor air, no wind howl, no music"}
+  },
+  "uses": {
+    "pop": {"takes": ["knock1", "knock2", "knock3"], "db": -20},
+    "ding": {"takes": ["knock2", "knock3"], "db": -19},
+    "cash": {"takes": ["knock1"], "db": -20},
+    "click": {"takes": ["tick1"], "db": -22},
+    "tick": {"takes": ["tick1"], "db": -22},
+    "type": {"takes": ["tick1"], "db": -24},
+    "swoosh": {"takes": ["swish1", "swish2", "swish3"], "db": -21},
+    "whoosh": {"takes": ["whoosh1"], "db": -19},
+    "thud": {"takes": ["thud1", "thud2"], "db": -18},
+    "impact": {"takes": ["impact1"], "db": -15},
+    "boom": {"takes": ["impact1"], "db": -13},
+    "stamp": {"takes": ["stamp1"], "db": -17},
+    "shimmer": {"takes": ["rustle1"], "db": -24},
+    "riser": {"takes": ["breeze1"], "db": -22}
+  }
+}

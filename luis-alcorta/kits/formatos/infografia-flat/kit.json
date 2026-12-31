@@ -1,0 +1,8 @@
+{
+  "format": "infografia-flat",
+  "engine": "canvas2d",
+  "files": ["info_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.IF: a long flat infographic poster that assembles on the words (blocks, 22 geometric icons, isotype rows, big numbers, donut, bars, thick arrows), camera scroll between sections, captions on a header band with a coral key-word block. API in the header of scenes/info_kit.js."
+}

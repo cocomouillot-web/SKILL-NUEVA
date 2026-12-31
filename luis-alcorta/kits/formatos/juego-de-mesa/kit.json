@@ -1,0 +1,8 @@
+{
+  "format": "juego-de-mesa",
+  "engine": "canvas2d",
+  "files": ["jm_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.JM: a board game on a wooden table. Printed board with a serpentine path of raised squares, glossy pawns that hop square by square, dice that tumble and land on a number, cards that slide off a deck and flip, coins, chips, an hourglass, score pops and stamps, a travelling camera, score-card captions and a giant-card sweep between scenes. API in the header of scenes/jm_kit.js."
+}

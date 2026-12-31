@@ -1,0 +1,8 @@
+{
+  "format": "escritorio-90",
+  "engine": "canvas2d",
+  "files": ["desk_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.DK: 90s computer desktop inside a beige monitor. Bevelled windows with zoom-open outlines, pixel icons, a moving mouse cursor, notepad, folders, alert boxes, copy and progress dialogs, a task switcher, bar and pie charts, error cascades, a taskbar with a clock, the grey shutdown veil; tooltip captions with the key word selected. API in the header of scenes/desk_kit.js."
+}

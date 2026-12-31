@@ -1,0 +1,9 @@
+{
+  "format": "objeto-macro-3d",
+  "engine": "stage3d",
+  "files": [],
+  "dirs": { "kit": "scenes/kit" },
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/city_example.js", "scenes/explain.js"],
+  "notes": "scenes/kit/macro.js: everyday objects up close in centimetres (a running escalator with grooved steps, yellow strips, comb plates and side brushes; sneaker, pencil, coin, ruler, bolt), glowing edge lines, dimension lines, the measurement card, slate studio lights, close camera helpers. API in its header."
+}

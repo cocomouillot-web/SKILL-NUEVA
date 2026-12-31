@@ -1,0 +1,8 @@
+{
+  "format": "plano-tecnico",
+  "engine": "canvas2d",
+  "files": ["cad_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.PT: cobalt drafting sheet, 3D wireframe engine (parts turn with hidden lines), orthographic views from the same model, true section cuts, dimensions that count up, drafting cursor, captions with a yellow selection box. API in the header of scenes/cad_kit.js."
+}

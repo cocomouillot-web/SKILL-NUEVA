@@ -1,0 +1,12 @@
+{
+  "format": "maqueta",
+  "engine": "stage3d",
+  "files": [],
+  "dirs": {},
+  "template": "prueba",
+  "remove": [
+    "scenes/hook.js",
+    "scenes/city_example.js",
+    "scenes/explain.js"
+  ]
+}

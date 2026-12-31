@@ -1,0 +1,8 @@
+{
+  "format": "jornal",
+  "engine": "canvas2d",
+  "files": ["jornal_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.JN: aged newsprint, masthead, stamping headlines, printed columns, halftone photos, engravings, red stamps and circles, clippings, spinning page, page turn, paper-slip captions. API in the header of scenes/jornal_kit.js."
+}

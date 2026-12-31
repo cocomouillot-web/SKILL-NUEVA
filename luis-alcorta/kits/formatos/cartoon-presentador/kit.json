@@ -1,0 +1,8 @@
+{
+  "format": "cartoon-presentador",
+  "engine": "canvas2d",
+  "files": ["cp_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.CP: cartoon studio set, original talking host (lip sync, poses, pointing), signs that drop/spring/slide in, number badges, X and check stamps, speech-bubble captions, striped wipe. API in the header of scenes/cp_kit.js."
+}

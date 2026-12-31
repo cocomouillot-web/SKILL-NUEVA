@@ -1,0 +1,8 @@
+{
+  "format": "lapiz-boceto",
+  "engine": "canvas2d",
+  "files": ["sketch_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.LB: pencil sketchbook. Blue construction lines then grainy graphite passes, hatching and rubbed tone, a wooden drawing mannequin, perspective studies, pencil-capital captions, pink-eraser transition. API in the header of scenes/sketch_kit.js."
+}

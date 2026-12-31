@@ -1,0 +1,8 @@
+{
+  "format": "dibujos-30",
+  "engine": "canvas2d",
+  "files": ["d30_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.D30: 1930s black-and-white rubber-hose cartoon: original cast (bean, kettle, clock, cloud, flower), white gloves, pie-cut eyes, everything breathing on the beat, animation on twos, backgrounds (hills, street, room, stage), title card, iris transitions, old-film grain/flicker/scratches and intertitle captions. API in the header of scenes/d30_kit.js."
+}

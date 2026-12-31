@@ -1,0 +1,8 @@
+{
+  "format": "casa-munecas",
+  "engine": "canvas2d",
+  "files": ["cm_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.CM: open-front wooden dollhouse (3 floors x 2 rooms + attic) with wallpapers, floors, lamps and furniture, wooden peg dolls that hop between spots, a camera that travels from room to room, badges and meters, stitched fabric-label captions. API in the header of scenes/cm_kit.js."
+}

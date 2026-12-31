@@ -1,0 +1,2 @@
+{ "style": "canvas2d", "name": "prueba-pantalla-dividida", "language": "es", "presenter": false, "chrome": false, "tail": 0.3,
+  "theme": { "accent": "#E8265E", "paper": "#17133A", "ink2": "#16C9C0", "grain": 0.012 }, "captions": { "emphasize": [] } }

@@ -1,0 +1,8 @@
+{
+  "format": "neon",
+  "engine": "canvas2d",
+  "files": ["neon_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.NE: neon tubes, lettering, icons, tube characters, marquee bulbs, hanging signs, wall/city backgrounds with bloom, light spill and wet-floor reflections, neon captions. API in the header of scenes/neon_kit.js."
+}

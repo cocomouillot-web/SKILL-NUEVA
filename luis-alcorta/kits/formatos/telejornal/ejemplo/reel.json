@@ -1,0 +1,16 @@
+{
+  "style": "canvas2d",
+  "name": "ejemplo",
+  "presenter": false,
+  "chrome": false,
+  "tail": 0.4,
+  "captions": false,
+  "theme": {
+    "accent": "#e3192b",
+    "paper": "#061232",
+    "ink2": "#ffc531",
+    "grain": 0.006
+  },
+  "language": "pt",
+  "format": "telejornal"
+}

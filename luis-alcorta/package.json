@@ -1,0 +1,18 @@
+{
+  "name": "luis-alcorta",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Luis Alcorta: Claude Code or Codex writes, voices, animates and renders videos: vertical 1080x1920 reels, horizontal 1920x1080 and square 1080x1080.",
+  "scripts": {
+    "doctor": "node tools/doctor.mjs",
+    "browser": "playwright install chromium-headless-shell",
+    "python": "python3 -m venv .venv && .venv/bin/python3 -m pip install --quiet numpy"
+  },
+  "dependencies": {
+    "playwright": "1.63.0",
+    "three": "0.186.1"
+  },
+  "license": "SEE LICENSE IN LICENSE.txt",
+  "author": "Luis Alcorta (@luisalcorta.ia)"
+}

@@ -1,0 +1,9 @@
+{
+  "format": "bloques-juguete",
+  "engine": "stage3d",
+  "files": [],
+  "dirs": { "kit": "scenes/kit" },
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/city_example.js", "scenes/explain.js"],
+  "notes": "scenes/kit/bloques.js: macro stop-motion of generic glossy toy blocks on a wooden table (bricks, planks, arches, wedges, roofs, digits), 12 fps stepped build with hand jitter, bokeh room, PINO the peg doll, own captions, flags and notes. API in its header."
+}

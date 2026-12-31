@@ -1,0 +1,1 @@
+{ "style": "canvas2d", "name": "prueba", "language": "es", "presenter": false, "captions": false, "chrome": false, "tail": 0.3, "theme": { "paper": "#171009", "accent": "#C4151C", "ink2": "#ECD566", "grain": 0.014 } }

@@ -1,0 +1,8 @@
+{
+  "format": "collage-editorial",
+  "engine": "canvas2d",
+  "files": ["collage_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.CE: editorial collage look. Halftone cut-out photos with a white cut edge made from any grey drawing (CE.photo / CE.place), ready cut-outs (cup, plant, bust, hand, building, globe, phone, coins, car, bulb, beans, sun, house, bag), coloured paper blocks, typed documents and hand-drawn charts, cut-out word labels, sticky notes, tape, clips, rubber stamps, marker circles, arrows, crossings and underlines, ransom-style cut-out captions, torn-sheet transition. API in the header of scenes/collage_kit.js."
+}

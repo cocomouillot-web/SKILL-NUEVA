@@ -1,0 +1,14 @@
+{
+  "format": "retro",
+  "engine": "canvas2d",
+  "files": [
+    "px_core.js",
+    "px_pieces.js"
+  ],
+  "dirs": {},
+  "template": "prueba",
+  "remove": [
+    "scenes/hook.js",
+    "scenes/middle.js"
+  ]
+}

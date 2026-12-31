@@ -1,0 +1,15 @@
+{
+  "format": "mapa",
+  "engine": "canvas2d",
+  "files": [
+    "figuras.js",
+    "mapa.js",
+    "tinta.js"
+  ],
+  "dirs": {},
+  "template": "prueba",
+  "remove": [
+    "scenes/hook.js",
+    "scenes/middle.js"
+  ]
+}

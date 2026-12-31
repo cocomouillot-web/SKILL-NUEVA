@@ -1,0 +1,8 @@
+{
+  "format": "contador-cartoon",
+  "engine": "canvas2d",
+  "files": ["contador_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.CC: soft flat cartoon rooms, a round-headed character with poses and faces, organs/objects with faces, props (calendar, loading bar, clock, battery, stamp, bubble, microscope view, crowd), a repetition counter pill and highlighted captions. API in the header of scenes/contador_kit.js."
+}

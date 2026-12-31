@@ -1,0 +1,8 @@
+{
+  "format": "tinta-china",
+  "engine": "canvas2d",
+  "files": ["sumi_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.TC: sumi-e ink and brush. Pressure brush strokes with dry-brush tails, washes, splatters, enso, bamboo, plum branch, birds, a wandering sage, koi, the red carved seal, rice paper, ink-bloom transition, bleeding serif captions. API in the header of scenes/sumi_kit.js."
+}

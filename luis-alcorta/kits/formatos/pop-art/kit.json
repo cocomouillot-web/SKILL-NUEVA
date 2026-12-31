@@ -1,0 +1,8 @@
+{
+  "format": "pop-art",
+  "engine": "canvas2d",
+  "files": ["pop_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.POP: 1960s pop-art canvas, one full-bleed painting per beat: giant Ben-Day dots, flat primaries, thick black contours with an off-register colour plate, dramatic close-up faces, silkscreen grids that repeat one object in four colourways, POW! bursts, rays, icon objects, dot and flash wipes. API in the header of scenes/pop_kit.js."
+}

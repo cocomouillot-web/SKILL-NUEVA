@@ -1,0 +1,8 @@
+{
+  "format": "pizarra-blanca",
+  "engine": "canvas2d",
+  "files": ["whiteboard_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.PB: dry-erase marker strokes that draw themselves, whiteboard background, magnets and sticky notes, marker character, doodles, marker handwriting captions, felt-eraser transition. API in the header of scenes/whiteboard_kit.js."
+}

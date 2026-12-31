@@ -1,0 +1,11 @@
+{
+  "style": "stage3d",
+  "name": "prueba-viaje-3d",
+  "look": "studio",
+  "captions": {
+    "off": true,
+    "keys": []
+  },
+  "tail": 0.3,
+  "language": "es"
+}

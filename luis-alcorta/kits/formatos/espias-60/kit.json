@@ -1,0 +1,8 @@
+{
+  "format": "espias-60",
+  "engine": "canvas2d",
+  "files": ["spy_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.SPY: 1960s spy title-sequence look: flat four-ink fields, cut-paper silhouettes in stop-motion steps, rings, arrows, bars, hand-cut titles, credit captions, bar and iris wipes. API in the header of scenes/spy_kit.js."
+}

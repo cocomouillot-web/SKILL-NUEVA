@@ -1,0 +1,8 @@
+{
+  "format": "living-cartoon",
+  "engine": "canvas2d",
+  "files": ["living_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.LV: warm living-room set (sofa, TV, frame, lamp, rug, clock, window), round-headed characters with poses and moods, props (calendar, meter, medal, bubbles, icons), giant cream words, top captions with a yellow selection box, room camera with push-ins and depth blur. API in the header of scenes/living_kit.js."
+}

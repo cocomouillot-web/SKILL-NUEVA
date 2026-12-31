@@ -1,0 +1,8 @@
+{
+  "format": "scrapbook",
+  "engine": "canvas2d",
+  "files": ["scrapbook_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.SB: kraft album page with patterned mats, polaroids that develop (10 photo scenes + portraits), washi tape that unrolls, postage stamps, rubber postmarks, tickets, tags, notes, map scraps with a route, pressed flowers, glossy stickers, ransom letters, white gel-pen doodles, page-slide transition, typewriter captions on torn strips. API in the header of scenes/scrapbook_kit.js."
+}

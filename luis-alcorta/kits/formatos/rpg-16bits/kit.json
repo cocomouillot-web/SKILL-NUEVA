@@ -1,0 +1,8 @@
+{
+  "format": "rpg-16bits",
+  "engine": "canvas2d",
+  "files": ["rpg_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.RP: original 16-bit pixel RPG. Tile-map world, walking hero, villagers, monsters, props and items baked as pixel art with outlines; blue gradient windows, menus with a hand cursor, HP/MP bars, damage numbers, banners, save slots; typewriter dialogue captions; mosaic, dithered fade and power-off transitions. API in the header of scenes/rpg_kit.js."
+}

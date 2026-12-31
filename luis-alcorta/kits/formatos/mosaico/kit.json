@@ -1,0 +1,8 @@
+{
+  "format": "mosaico",
+  "engine": "canvas2d",
+  "files": ["mosaic_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.MO: Roman floor mosaic look. Any vector drawing becomes tesserae (MO.shape) that fly in and click into place (MO.place), words and numbers in tiles (MO.text), ready motifs (person, column, amphora, fish, bird, boat, sun, tree, volcano, arches, block, wreath, wave band, sack, star, heart), limestone floor, meander border, tabula ansata captions with tiled lettering, falling-tile transition. API in the header of scenes/mosaic_kit.js."
+}

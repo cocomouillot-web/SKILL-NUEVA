@@ -1,0 +1,8 @@
+{
+  "format": "cartoon-cenital",
+  "engine": "canvas2d",
+  "files": ["cenital_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.CN: top-down flat cartoon (rooms as a floor plan, beds, bathtubs, people lying or walking seen from above), heat spots, a magnifier lens with skin and tube cross-sections, side view of a bed, one-big-word captions. API in the header of scenes/cenital_kit.js."
+}

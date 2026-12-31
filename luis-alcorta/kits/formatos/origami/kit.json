@@ -1,0 +1,8 @@
+{
+  "format": "origami",
+  "engine": "canvas2d",
+  "files": ["origami_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.OG: studio backdrop, faceted two-tone paper figures that fold themselves in (crane, fox, boat, house, heart, star, person...), your own faceted props (OG.facets / OG.auto), paper confetti, folding-flap transition, folded-ribbon captions. API in the header of scenes/origami_kit.js."
+}

@@ -1,0 +1,8 @@
+{
+  "format": "ciencia-blanca",
+  "engine": "canvas2d",
+  "files": ["science_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.CB: white grid page with a navy study header and captions, flat outlined athletes with poses, bench and dumbbells, study data cards (counters, timers, staircase bars, battery, A vs B, stat, stamps). API in the header of scenes/science_kit.js."
+}

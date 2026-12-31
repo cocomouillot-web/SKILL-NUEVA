@@ -1,0 +1,8 @@
+{
+  "format": "linea-continua",
+  "engine": "canvas2d",
+  "files": ["oneline_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.LC: one continuous ink line that draws a shape and morphs into the next without lifting, warm paper, flat colour blobs, serif captions with a one-line flourish. API in the header of scenes/oneline_kit.js."
+}

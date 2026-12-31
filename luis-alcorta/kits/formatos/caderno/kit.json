@@ -1,0 +1,8 @@
+{
+  "format": "caderno",
+  "engine": "canvas2d",
+  "files": ["caderno_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.CD: pen strokes that draw themselves, lined notebook page, highlighter, sticky notes, washi tape, doodle buddy, handwritten captions on the rules, page-flip transition. API in the header of scenes/caderno_kit.js."
+}

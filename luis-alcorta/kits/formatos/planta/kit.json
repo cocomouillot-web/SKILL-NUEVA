@@ -1,0 +1,8 @@
+{
+  "format": "planta",
+  "engine": "canvas2d",
+  "files": ["blueprint_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.BP: blueprint paper, self-drawing technical lines, dimensions, callouts, hatching, drafting tools, machine parts, stencil captions. API in the header of scenes/blueprint_kit.js."
+}

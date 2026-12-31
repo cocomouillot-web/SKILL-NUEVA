@@ -1,0 +1,8 @@
+{
+  "format": "libro-desplegable",
+  "engine": "canvas2d",
+  "files": ["popup_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.PB: a pop-up book open on a wooden table (standing wall page + floor page), printed paper cut-outs that stand up on their words (library of ~36 pieces + your own art), jointed puppets on brass rivets, paper animals, pull-tabs, flaps, a turning wheel, page-turn transition, storybook captions on a deckled card. API in the header of scenes/popup_kit.js."
+}

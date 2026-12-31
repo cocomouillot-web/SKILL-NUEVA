@@ -1,0 +1,8 @@
+{
+  "format": "constructivista",
+  "engine": "canvas2d",
+  "files": ["cons_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.CONS: constructivist poster look in red, black and cream: aged paper, diagonal bands, circles and wedges that slam in, angled block capitals, halftone photomontage cut-outs, lattice towers, megaphone lines, slash and split wipes. API in the header of scenes/cons_kit.js."
+}

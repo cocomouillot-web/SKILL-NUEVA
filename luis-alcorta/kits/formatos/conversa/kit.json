@@ -1,0 +1,8 @@
+{
+  "format": "conversa",
+  "engine": "canvas2d",
+  "files": ["cv_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.CV: phone with an original messaging app, bubbles with typing dots, voice notes, photos, stickers, drawn emojis and avatars, read ticks, reactions, lock screen, notifications, narrator caption pill. API in the header of scenes/cv_kit.js."
+}

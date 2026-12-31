@@ -1,0 +1,16 @@
+{
+  "style": "canvas2d",
+  "name": "ejemplo",
+  "presenter": false,
+  "chrome": false,
+  "tail": 0.6,
+  "captions": false,
+  "theme": {
+    "accent": "#7b4dff",
+    "paper": "#efe8ff",
+    "ink2": "#ff5a7a",
+    "grain": 0.006
+  },
+  "language": "pt",
+  "format": "conversa"
+}

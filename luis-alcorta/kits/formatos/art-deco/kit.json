@@ -1,0 +1,8 @@
+{
+  "format": "art-deco",
+  "engine": "canvas2d",
+  "files": ["deco_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.DECO: 1930s Art Deco poster look: black lacquer grounds, moving-light gold, stepped frames, sunbursts, fans, stepped towers, marquee bulbs that light one by one, tall spaced capitals, door and fan wipes. API in the header of scenes/deco_kit.js."
+}

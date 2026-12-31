@@ -1,0 +1,8 @@
+{
+  "format": "vhs-glitch",
+  "engine": "canvas2d",
+  "files": ["vhs_kit.js"],
+  "template": "template",
+  "remove": ["scenes/hook.js", "scenes/middle.js"],
+  "notes": "window.VH: 90s home-video tape. Soft camcorder footage (rooms, people, cake, balloons, TV, cassette, polaroid, calendar) passed through a tape treatment: colour bleed, wobble, tracking band, head-switching noise, grain; PLAY/REC/PAUSE/REW display with date and clock; glitch cuts, rewind, blue screen, static; tape-style captions. API in the header of scenes/vhs_kit.js."
+}
